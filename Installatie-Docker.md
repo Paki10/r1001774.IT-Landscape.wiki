@@ -26,3 +26,11 @@ Als alles goed is verlopen verschijnt er in je browser bij downloads zo iets
 
 ### 3.3.7 Normaal zou je dan de Docker Dekstop moeten zien 
 ![afbeelding](https://github.com/user-attachments/assets/2458119a-78d9-4445-a5f1-f3814586e866)
+
+# 3.3.8 Je Docker Applicatie zou er zo moeten uit zien als je het opent.
+![afbeelding](https://github.com/user-attachments/assets/c27cc464-2d6e-4484-b532-e69fb8652b34)
+
+### Ik heb al de turtorial gedaan daarmee dat je het volgende ziet:
+- Container ID
+- Een Image
+- Poorten
