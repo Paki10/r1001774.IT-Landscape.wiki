@@ -105,7 +105,7 @@ _**docker run -dp 3000:3000 getting-started**_
 <img src="https://github.com/user-attachments/assets/20fb5c06-9358-49bb-a863-01282adf021a"  width="400"/> 
 <img src="https://github.com/user-attachments/assets/6a287e8c-3626-4abd-af3f-478c6e39377c"  width="400"/>
 
-### 4.2.0 Updaten van het Todo List
+### 4.2 Updaten van het Todo List
 Stap 1:
 
 We gaan lijn 56 in de app.js gaan aanpassen en updaten.
@@ -158,7 +158,7 @@ _**docker run -dp 3000:3000 getting-started**_
 
 <img src="https://github.com/user-attachments/assets/e1cb1bc4-d4c4-4045-a6cf-23a63ec786eb"  width="400"/>
 
-### 4.3.0 Repo createn en Image pushen
+### 4.3 Repo createn en Image pushen
 
 1. Navigeer naar Docker Hub (https://hub.docker.com/) en log in indien nodig.
 
@@ -191,7 +191,51 @@ _** docker tag getting-started shahzeb111/getting-started **_
 
 _** docker push shahzeb111/getting-started **_
 
-<img src="https://github.com/user-attachments/assets/f27e8304-3052-40eb-a367-014cc5d865d4)
+<img src="https://github.com/user-attachments/assets/f27e8304-3052-40eb-a367-014cc5d865d4 "  width="400"/>
+
+### 4.3.1 Container Image runnen op een nieuwe terminal
+1. Open "Play With Docker".
+- via dit link:
+https://labs.play-with-docker.com/
+- Log je in.
+Je zou nu dit zien
+<img src="https://github.com/user-attachments/assets/684e9181-edba-47e8-84aa-14609d4063c2"  width="400"/>
+
+2. Pull je Container Image
+- via dit commando
+docker run -dp 3000:3000 YOUR-USER-NAME/getting-started
+
+- Indien je dat heb gedaan zie je het volgende:
+![afbeelding](https://github.com/user-attachments/assets/8628a429-6344-4ec0-8985-ff4ff7ca340f)
+
+## 4.4 CRUD DB
+
+Het is uiteraard logisch dat alles wat we aan het doen zijn in onze todo list, dat het ook effectief opgeslagen moet blijven. Zo behoudt je al de data en moet je niet beginnen van scratch. We gebruiken een DB, namelijk een database, waar al de informatie word opgeslagen van wat we allemaal doen in onze todo list. De veranderingen of aanpassingen kunnen dan ook niet gezien worden in andere containers, ook al gebruiken ze dezelfde image.
+
+### 4.4.1 Ubuntu
+
+1. We gaan Ubuntu gaan runnen in onze terminal met de volgende commando _** docker run -d ubuntu bash -c "shuf -i 1-10000 -n 1 -o /data.txt && tail -f /dev/null" **_ . Dit zijn eigenlijk 2 commando's, de eerste commando gaat een random getal kiezen en die neer schrijven in de data.txt bestand. De tweede commando leest de txt file en zorgt er voor dat de container blijft draaien.
+
+- Indien je de commando hebt uitgevoerd krijg je dit te zien in je container 
+![afbeelding](https://github.com/user-attachments/assets/eebd68f5-6aa5-488a-a72e-76e3db12ceae)
+
+2. Checken Ubuntu file
+Als een goede Programeur valideer je zoveel als je kan. Je kijkt alles grondig na, zodat je later geen issue hebt waardoor je applicatie zou crashen, want we weten allemaal wat er dan te doen staat DEBUGGEN en niemand vind het leuk om voor een lange tijd bugs zitten op te lossen. Om te valideren of dat alles goed gemaakt is geweest ga je als volgt werken
+1. ga naar je Docker app en kijk je naar ubuntu container voor de 3 puntjes
+2. Klik op de 3 puntjes
+3. Klik op "open terminal"
+
+![afbeelding](https://github.com/user-attachments/assets/acfff7f0-3f06-42b0-9c8b-5c5923c29fd9)
+
+
+4. In de terminal run je het volgende commando _**cat /data.txt**_ . Je krijgt vervolgens een cijfer te zien tussen 1 en 10000.
+
+![afbeelding](https://github.com/user-attachments/assets/9b560f5d-8763-4b52-907f-c3b1cbf36aea)
+
+- Op deze manier start je een DB met ubuntu en voeg je daar data in.
+
+
+
 
 
 
