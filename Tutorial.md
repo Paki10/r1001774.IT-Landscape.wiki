@@ -214,7 +214,7 @@ Het is uiteraard logisch dat alles wat we aan het doen zijn in onze todo list, d
 
 ### 4.4.1 Ubuntu
 
-1. We gaan Ubuntu gaan runnen in onze terminal met de volgende commando _** docker run -d ubuntu bash -c "shuf -i 1-10000 -n 1 -o /data.txt && tail -f /dev/null" **_ . Dit zijn eigenlijk 2 commando's, de eerste commando gaat een random getal kiezen en die neer schrijven in de data.txt bestand. De tweede commando leest de txt file en zorgt er voor dat de container blijft draaien.
+1. We gaan Ubuntu gaan runnen in onze terminal met de volgende commando _ ** docker run -d ubuntu bash -c "shuf -i 1-10000 -n 1 -o /data.txt && tail -f /dev/null" ** _ . Dit zijn eigenlijk 2 commando's, de eerste commando gaat een random getal kiezen en die neer schrijven in de data.txt bestand. De tweede commando leest de txt file en zorgt er voor dat de container blijft draaien.
 
 - Indien je de commando hebt uitgevoerd krijg je dit te zien in je container 
 ![afbeelding](https://github.com/user-attachments/assets/eebd68f5-6aa5-488a-a72e-76e3db12ceae)
