@@ -96,6 +96,8 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 - docker-compose.yml file en commando's : https://github.com/docker/awesome-compose/tree/master/wordpress-mysql en https://www.youtube.com/watch?v=gEceSAJI_3s
 - hier vind je uitleg over de omgevingsvariabelen: https://hub.docker.com/_/wordpress
 
+# 4.0 CV Shahzeb
+
 
 
 
