@@ -93,8 +93,7 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 - Classic Editor: https://www.youtube.com/results?search_query=Classic+editor+wordpress
 - Programeer taal: https://elementor.com/blog/programming-language-wordpress/
 - Waarom is WordPress? https://www.xel.nl/academy/waarom-wordpress-voordelen-van-wordpress/
-- docker-compose.yml file : https://github.com/docker/awesome-compose/tree/master/wordpress-mysql en https://www.youtube.com/watch?v=gEceSAJI_3s
-
+- docker-compose.yml file en commando's : https://github.com/docker/awesome-compose/tree/master/wordpress-mysql en https://www.youtube.com/watch?v=gEceSAJI_3s
 - hier vind je uitleg over de omgevingsvariabelen: https://hub.docker.com/_/wordpress
 
 
