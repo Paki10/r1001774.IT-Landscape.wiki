@@ -1,12 +1,25 @@
-# CMS
+# Content Management System
 ## Wat is CMS?
-een Content Managment System is een tool waarmee je een site kan bouwen en deze ook zelf eenvoudig en gemakkelijk kan aanpassen. Het is dus een systeem waarmee je online content kan aanpassen. Bijvoorbeeld je zou berichten kunnen plaatsen, foto's kunnen plaatsen, je kan het kleuren geven enz... . Het belangrijkste er aan is dus dat je achter de schermen met behulp van een dashboard blogs en artikelen kunt publiceren. Het is een vrij eenvoudig systeem om te gebruiken en voor klein handelaars of restaurant is dit perfect om een site op te kunnen bouwen.
+Een Content Management System (CMS) is een tool waarmee je een website kunt bouwen en deze vervolgens eenvoudig en gemakkelijk zelf kunt aanpassen. Het is dus een systeem waarmee je online content kunt beheren.
+
+Bijvoorbeeld: je kunt berichten en foto’s plaatsen, kleuren aanpassen, enzovoort.
+
+Het belangrijkste is dat je via een dashboard " achter de schermen " blogs en artikelen kunt publiceren.
+
+Het is een vrij eenvoudig systeem om te gebruiken, en voor kleine handelaars of restaurants is het perfect om een website mee op te bouwen.
 
 ## WordPress
 Dit is de CMS dat ik ga gebruiken om mijn kennis te vergaren.
 
 ### Waarom gebruik ik WordPress?
-WordPress is één van de meest populaire Content Management System. Dit komt omdat WordPress enorm veel thema's heeft en heel goeie plugins heeft. Uiteraard gebruik ik het omdat het een open source is. Daarnaast heeft WordPress een zeer grote community, dus als je iets niet begrijpt kan je makkelijk een antwoord vinden op je vraag.
+WordPress is een van de meest populaire Content Management Systemen.
+Dit komt doordat WordPress enorm veel thema’s en zeer goede plugins biedt.
 
-### Verschil met andere CMS
-De reden dat WordPress het meest gebruikte CMS is is omdat je hiervoor weinig technische kennis nodig hebt. Vergeleken met CMS zoals Drupal en Typo3 en Magento is de technische kennis vele minder en deze CMS'en zijn moeilijker om te gebruiken en verwachten een wat grondigere technische kennis.
+Daarnaast gebruik ik het omdat het open source is. WordPress heeft ook een zeer grote community, waardoor je gemakkelijk antwoorden kunt vinden als je ergens vast zit.
+
+Een belangrijke reden waarom WordPress zo’n goed CMS is, is dat je eenvoudig andere applicaties kunt koppelen aan WordPress 
+
+### Verschil met andere CMS'en
+De reden dat WordPress het meest gebruikte CMS is, is dat je er weinig technische kennis voor nodig hebt.
+
+In vergelijking met CMS’en zoals Drupal, Typo3 en Magento, ligt de technische drempel bij WordPress veel lager. Deze andere systemen zijn moeilijker in gebruik en vereisen een meer diepgaande technische kennis.
