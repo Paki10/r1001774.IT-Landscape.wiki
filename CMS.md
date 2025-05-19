@@ -110,7 +110,19 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 4. Ik geef mijn pagina een titel
 ![afbeelding](https://github.com/user-attachments/assets/43aab5e7-656c-4a14-b85a-6a2c5471aab4)
 
-5. Ik ga naar plugins en zoek op CV.
+5. Ik ga naar plugins en zoek op Astra. Ik doe dit zodat ik een mooi template krijg waarop ik mijn CV website kan bouwen.
+![afbeelding](https://github.com/user-attachments/assets/c6905dff-0fea-43f0-add1-9ed389557d89)
+6. Als ik wilde editen kwam er constant dat ik Elemntor moest instaleren dus heb ik het gedaan.
+![afbeelding](https://github.com/user-attachments/assets/8d9126e3-7b44-41ce-9223-229f387107c1)
+
+7. Ik maak een account op Elementor
+![afbeelding](https://github.com/user-attachments/assets/894d197c-8ca1-4ec8-82a0-efe7488d2243)
+
+8. Ik heb mijn wordpress en Elementor gelinkd met elkaar
+![afbeelding](https://github.com/user-attachments/assets/4eb40981-2795-4d31-8487-eecd91889305)
+
+
+
 
 
 
