@@ -1,5 +1,5 @@
 # Content Management System
-## Wat is CMS?
+## 1.0 Wat is CMS?
 Een Content Management System (CMS) is een tool waarmee je een website kunt bouwen en deze vervolgens eenvoudig en gemakkelijk zelf kunt aanpassen. Het is dus een systeem waarmee je online content kunt beheren.
 
 Bijvoorbeeld: je kunt berichten en foto’s plaatsen, kleuren aanpassen, enzovoort.
@@ -8,10 +8,10 @@ Het belangrijkste is dat je via een dashboard " achter de schermen " blogs en ar
 
 Het is een vrij eenvoudig systeem om te gebruiken, en voor kleine handelaars of restaurants is het perfect om een website mee op te bouwen.
 
-## WordPress
+## 2.0 WordPress
 Dit is de CMS dat ik ga gebruiken om mijn kennis te vergaren.
 
-### Waarom gebruik ik WordPress?
+### 2.1 Waarom gebruik ik WordPress?
 WordPress is een van de meest populaire Content Management Systemen.
 Dit komt doordat WordPress enorm veel thema’s en zeer goede plugins biedt.
 
@@ -19,7 +19,73 @@ Daarnaast gebruik ik het omdat het open source is. WordPress heeft ook een zeer 
 
 Een belangrijke reden waarom WordPress zo’n goed CMS is, is dat je eenvoudig andere applicaties kunt koppelen aan WordPress 
 
-### Verschil met andere CMS'en
+### 2.2 Verschil met andere CMS'en
 De reden dat WordPress het meest gebruikte CMS is, is dat je er weinig technische kennis voor nodig hebt.
 
 In vergelijking met CMS’en zoals Drupal, Typo3 en Magento, ligt de technische drempel bij WordPress veel lager. Deze andere systemen zijn moeilijker in gebruik en vereisen een meer diepgaande technische kennis.
+
+### 2.3 Editors
+
+er zijn dus 3 soorteen editors:
+
+1. Gutenberg Editor (Block Editor)
+-Default Editor
+- Werd geïntroduceerd op 6 december 2018 bij de WordPress versie 5.0
+- Blokken : Het werkt met blokken. Elke tekst of afbeelding of video is een blok. Dat je makkelijk kunt aanpassen en verplaatsen.
+- Herbruikbaarheid: je kan zelf blokken maken en ze een naam geven en in de categorieën iets kiezen. De grootte en welke lettertype kan je ook bepalen. Je kan deze blokken dan vervolgens hergebruiken als je ze weer nodig hebt.4
+- Drag and Drop systeem: je pakt bijvoorbeeld een tekst veld, sleept het op de website dat je hebt en laat het daar vallen. Zo kan je dan daar in iets typen.
+
+2. Classic Editor:
+
+- Oude versie van editen. Je kan het vergelijken met Microsoft Word. 
+- Hier heb je wel een klein beetje kennis nodig over HTML en CSS  als je een website wil maken. Bijvoorbeeld je gaat kennis moeten hebben over elementen zoals "div", classes en dan voor de CSS ga je moeten weten wat een display is enz...
+
+3. Page Builders:
+- Elementor: Deze tool kan je gebruiken om pagina's te bouwen met nog meer controle dan Gutenberg.
+
+### 2.4 Achterliggende programeertaal en technologie
+- De fundamentele code is geschreven met de taal PHP
+- PHP runt de pages en laad ze dankzij de data dat is opgeslagen in databases met behulp van mySQL
+- Voor de blokken hebben ze HTML gebruikt voor de structuur
+-CSS hebben ze gebruikt voor de lay-out
+-JavaScript hebben ze gebruikt voor de animaties en interactieve elementen.
+
+# 3.0 Opstart CMS met Docker
+## 3.1 Stap voor stap WordPress starten met Docker
+### 3.1.1 Aanmaak folder en YML bestand
+1. Maak een nieuwe folder aan WordPress-Docker.
+![afbeelding](https://github.com/user-attachments/assets/2bb5bfac-492e-49e7-b76f-93ac937fb647)
+2. Open de folder en maak er een YML bestand in
+![afbeelding](https://github.com/user-attachments/assets/7f18fa8a-b0bf-4b97-97d0-d89cf8602738)
+3. Open je bestand in Visual Studio Code en open je YAML file
+- Geef aan welke Docker Compose versie je wilt (beste versie is 3.8)
+- Definieer je containers (deze vormen samen je applicatie)
+- Reference welke Docker Image gaat gebruikt worden (WordPress en mySQL)
+- Geef een poort aan waar op je applicatie gaat runnen
+- Environment: geef je container een naam en wachtwoord, ... .
+- Volumes: zorgt ervoor dat alle data blijft opgeslagen.
+- Dependencies: Zorgt ervoor dat WordPress gaat starten, nadat de database is geladen.
+![afbeelding](https://github.com/user-attachments/assets/dc8bc976-5d95-4d5f-a3ee-817f82a6d7bf)
+4. Start de container
+- Gebruik de commando ** docker-compose up -d ** om je container te starten.
+![afbeelding](https://github.com/user-attachments/assets/ccc086fb-3d9a-44f4-ac16-0ba3a540ca79)
+5. Zoek de localhost
+- Schrijf https://localhost:"jouw poort nummer"
+ Bij poorten in je YAML file heb je een poort nummer gegeven. Gberuik deze poort nummer. Je zou dan dit moeten zien.
+![afbeelding](https://github.com/user-attachments/assets/a125598e-9c74-47b5-ba23-2d65d341cbdb)
+
+## 3.2 Installatie WordPress
+### Benodigde informatie geven
+- Vul je informatie gegevens in.
+![afbeelding](https://github.com/user-attachments/assets/ae2bf812-24ca-4e6c-8845-815c0895f436)
+
+
+
+
+
+ 
+
+
+
+
+
