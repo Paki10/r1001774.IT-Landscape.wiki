@@ -121,6 +121,25 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 8. Ik heb mijn wordpress en Elementor gelinkd met elkaar
 ![afbeelding](https://github.com/user-attachments/assets/4eb40981-2795-4d31-8487-eecd91889305)
 
+9. Ik importeer een template waar op ik kan werken met behulp van de plugins
+![afbeelding](https://github.com/user-attachments/assets/94fef1bd-5376-4c78-95a8-3c4fe690873f)
+
+10. Ik pas de typografie aan van de tekst, zodat het mooier lijkt
+![afbeelding](https://github.com/user-attachments/assets/0ca8fe2b-444b-443a-ba04-abea21b2982b)
+
+11. Ik heb mijn foto geplaatst en ik ga deze stijlen om het in een perfecte formaat te krijgen
+![afbeelding](https://github.com/user-attachments/assets/81a950a2-f98d-4a22-9316-0ff76bc51185)
+![afbeelding](https://github.com/user-attachments/assets/c036b06b-2c5d-4e3a-9aad-652c91e4a64d)
+
+12. Ik pas de tekst aan en vertel wat meer over mezelf 
+![afbeelding](https://github.com/user-attachments/assets/4ab279b8-0346-43de-bca1-6f17ac596371)
+
+13. Ik vul mijn skill sets in en pas deze perfect aan via de inhoud
+![afbeelding](https://github.com/user-attachments/assets/bb2c8673-b881-41d4-8839-5f5882ed8d3b)
+
+
+
+
 
 
 
