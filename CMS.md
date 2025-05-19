@@ -97,7 +97,20 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 - hier vind je uitleg over de omgevingsvariabelen: https://hub.docker.com/_/wordpress
 
 # 4.0 CV Shahzeb
+## 4.1 Stap per stap uitleg hoe ik mijn CV pagina heb gemaakt
+### 4.1.1 Aanmelden
+- Als eerste heb ik mezelf aangemeld zodat ik op mijn WordPress Dashboard kon geraken.
+![afbeelding](https://github.com/user-attachments/assets/c5a1cb65-6f00-43df-87ce-50473b28cf9d)
 
+### Pagina maken
+1. Ik klik op de drie-streepjes in de WordPress Dashboard
+2. Ik klik op pagina's
+3. Ik klik op pagina Toevoegen
+![afbeelding](https://github.com/user-attachments/assets/eeb78c1e-be82-4e16-a104-473b729a6445)
+4. Ik geef mijn pagina een titel
+![afbeelding](https://github.com/user-attachments/assets/43aab5e7-656c-4a14-b85a-6a2c5471aab4)
+
+5. Ik ga naar plugins en zoek op CV.
 
 
 
