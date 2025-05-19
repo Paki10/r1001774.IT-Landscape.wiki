@@ -54,9 +54,12 @@ er zijn dus 3 soorteen editors:
 ## 3.1 Stap voor stap WordPress starten met Docker
 ### 3.1.1 Aanmaak folder en YML bestand
 1. Maak een nieuwe folder aan WordPress-Docker.
+
 ![afbeelding](https://github.com/user-attachments/assets/2bb5bfac-492e-49e7-b76f-93ac937fb647)
 2. Open de folder en maak er een YML bestand in
+
 ![afbeelding](https://github.com/user-attachments/assets/7f18fa8a-b0bf-4b97-97d0-d89cf8602738)
+
 3. Open je bestand in Visual Studio Code en open je YAML file
 - Geef aan welke Docker Compose versie je wilt (beste versie is 3.8)
 - Definieer je containers (deze vormen samen je applicatie)
@@ -75,9 +78,26 @@ er zijn dus 3 soorteen editors:
 ![afbeelding](https://github.com/user-attachments/assets/a125598e-9c74-47b5-ba23-2d65d341cbdb)
 
 ## 3.2 Installatie WordPress
-### Benodigde informatie geven
+### 3.2.1 Benodigde informatie geven
 - Vul je informatie gegevens in.
 ![afbeelding](https://github.com/user-attachments/assets/ae2bf812-24ca-4e6c-8845-815c0895f436)
+### 3.2.2 Meld je aan
+- Nadat je alles hebt ingegeven met je jezelf aan en krijg je het volgende te zien.
+![afbeelding](https://github.com/user-attachments/assets/7ec2c396-7237-4d33-bb52-1bee9b195168)
+### 3.2.3 Ter controle
+- Ga naar je Docker dekstop en kijk of je wordpress-docker er staat.
+![afbeelding](https://github.com/user-attachments/assets/df0d8e38-17c9-4011-b9af-d1d2300145db)
+## 3.3 verwijzing bronnen
+Indien je problemen of moeilijkheden had bij de installatie kan je hier een bredere uitleg krijgen.
+- voor uitleg over Gutenberg: https://kinsta.com/nl/blog/gutenberg-wordpress-editor/
+- Classic Editor: https://www.youtube.com/results?search_query=Classic+editor+wordpress
+- Programeer taal: https://elementor.com/blog/programming-language-wordpress/
+- Waarom is WordPress? https://www.xel.nl/academy/waarom-wordpress-voordelen-van-wordpress/
+- docker-compose.yml file : https://github.com/docker/awesome-compose/tree/master/wordpress-mysql en https://www.youtube.com/watch?v=gEceSAJI_3s
+
+- hier vind je uitleg over de omgevingsvariabelen: https://hub.docker.com/_/wordpress
+
+
 
 
 
