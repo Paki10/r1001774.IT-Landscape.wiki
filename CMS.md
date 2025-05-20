@@ -192,9 +192,8 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 - Afbeeldingen erin gezet
 - De afbeeldingen hebben te maken met mijn persoonlijkheid
 
-<img src="https://github.com/user-attachments/assets/43ed1b00-ac33-415b-aed2-ee4dc142a760" width="400"/>
+<img src="https://github.com/user-attachments/assets/c4964b19-48a2-4e20-b680-53c97aa61db7" width="400"/>
 
-<img src="https://github.com/user-attachments/assets/8b378d8d-e01b-4e60-96a3-74938d6a0591" width="400"/>
 
 4.1.3 Eind resultaat CV Shahzeb
 
@@ -210,6 +209,7 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 
 <img src="https://github.com/user-attachments/assets/53a31efb-3b0e-414a-acdc-e1851f94c9e4" width="400"/>
 
-<img src="https://github.com/user-attachments/assets/1b7111a9-eb5c-44e8-b450-e4a3d74e3f41" width="400"/>
+
+<img src="https://github.com/user-attachments/assets/b8d0c13b-7ce8-4a54-8071-a7109a15cebc" width="400"/>
 
 
