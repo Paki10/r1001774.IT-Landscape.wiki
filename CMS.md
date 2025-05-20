@@ -136,6 +136,38 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 
 13. Ik vul mijn skill sets in en pas deze perfect aan via de inhoud
 ![afbeelding](https://github.com/user-attachments/assets/bb2c8673-b881-41d4-8839-5f5882ed8d3b)
+14. Mijn sterke punten
+- Ik vertel hier over mijn sterke punten.
+- Deze pas ik aan door gebruik van de tekst velden
+![afbeelding](https://github.com/user-attachments/assets/17b09035-af1c-41fb-8f54-7afb15760541)
+
+14.Vaardigheden
+- Ik spreek hier over mijn vaardigheden
+- Dit doe ik door op de blokjes te klikken en zo de tekst aan te passen.
+![afbeelding](https://github.com/user-attachments/assets/8ba314f7-f1cb-47e3-abf1-79664c370b6b)
+
+15. Werk ervaring
+- Ik doe dit 3 keer.
+- Ik vertel hier over mijn werkervaring.
+- Ik vul dit in via de tekst velden
+- Door de afbeelding kiezen, zet ik een foto erbij.
+![afbeelding](https://github.com/user-attachments/assets/6d9bb273-4b20-48ca-bfe4-cb921fcb3588)
+![afbeelding](https://github.com/user-attachments/assets/a9c06e50-19fc-49a6-ba6c-2e5bb67043af)
+![afbeelding](https://github.com/user-attachments/assets/10e8dca3-8b2f-4b56-bf66-ee95c941e18e)
+
+16. Portfolio
+- Afbeeldingen erin gezet
+- De afbeeldingen hebben te maken met mijn persoonlijkheid
+![afbeelding](https://github.com/user-attachments/assets/43ed1b00-ac33-415b-aed2-ee4dc142a760)
+![afbeelding](https://github.com/user-attachments/assets/8b378d8d-e01b-4e60-96a3-74938d6a0591)
+
+
+
+
+
+
+
+
 
 
 
