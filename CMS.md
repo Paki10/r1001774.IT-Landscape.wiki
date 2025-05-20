@@ -55,7 +55,7 @@ er zijn dus 3 soorteen editors:
 ### 3.1.1 Aanmaak folder en YML bestand
 1. Maak een nieuwe folder aan WordPress-Docker.
 
-![afbeelding](https://github.com/user-attachments/assets/2bb5bfac-492e-49e7-b76f-93ac937fb647)
+<img = "https://github.com/user-attachments/assets/2bb5bfac-492e-49e7-b76f-93ac937fb647) 
 2. Open de folder en maak er een YML bestand in
 
 ![afbeelding](https://github.com/user-attachments/assets/7f18fa8a-b0bf-4b97-97d0-d89cf8602738)
@@ -102,7 +102,7 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 - Als eerste heb ik mezelf aangemeld zodat ik op mijn WordPress Dashboard kon geraken.
 ![afbeelding](https://github.com/user-attachments/assets/c5a1cb65-6f00-43df-87ce-50473b28cf9d)
 
-### Pagina maken
+### 4.1.2 Pagina maken voor mijn CV.
 1. Ik klik op de drie-streepjes in de WordPress Dashboard
 2. Ik klik op pagina's
 3. Ik klik op pagina Toevoegen
@@ -161,28 +161,13 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 ![afbeelding](https://github.com/user-attachments/assets/43ed1b00-ac33-415b-aed2-ee4dc142a760)
 ![afbeelding](https://github.com/user-attachments/assets/8b378d8d-e01b-4e60-96a3-74938d6a0591)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
+4.1.3 Eind resultaat CV Shahzeb
+![afbeelding](https://github.com/user-attachments/assets/d733887b-d664-4d44-9acb-5206382a6095)
+![afbeelding](https://github.com/user-attachments/assets/23d7eb65-9869-4084-9dbf-8e7c9f722ab9)
+![afbeelding](https://github.com/user-attachments/assets/4b55eb49-8263-44bf-975a-97322d69c7bf)
+![afbeelding](https://github.com/user-attachments/assets/bca915c9-3603-4c08-abbb-b1933dfd932a)
+![afbeelding](https://github.com/user-attachments/assets/005cef0c-fa75-491a-b56c-5ab99c2b2ebd)
+![afbeelding](https://github.com/user-attachments/assets/53a31efb-3b0e-414a-acdc-e1851f94c9e4)
+![afbeelding](https://github.com/user-attachments/assets/1b7111a9-eb5c-44e8-b450-e4a3d74e3f41)
 
 
