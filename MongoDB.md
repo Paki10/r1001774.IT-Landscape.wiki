@@ -1,25 +1,29 @@
 # 1.0 MongoDB
 ## 1.1 Uitleg MongoDB
 ### 1.1.1 Wat is MongoDB?
-Mongo DB is een database Management System. Het is een document databank dat gebruik maakt van een NoSQL formaat. Vele bedrijven gebruiken dit, bedrijven zoals EA, Adobe, Facebook, enz... . 
+Mongo DB is een database Management System. Het is een document databank dat gebruik maakt van een NoSQL formaat. Vele bedrijven grote bedrijven zoals EA, Adobe, Facebook maken gebruik van MongoDB.
+ 
 ### 1.1.2 Wat betekent NoSQL?
-Not- Only - Structured - Query - Language. Dit werkt op dezelfde manier als een SQL maar dan zonder tabellen, kolommen enz... . In plaats van tabellen en kolommen te gebruiken, gebruik je bij NoSQL eigenlijk objects.
+NoSQL staat voor "Not Only Structured Query Language". Dit werkt op dezelfde manier als een SQL maar dan zonder tabellen, kolommen enz... . In plaats van tabellen en kolommen te gebruiken, gebruik je bij NoSQL eigenlijk objecten.
+
 SQL:
-- Stel dat je een persoon hebt met een id, naam, achternaam, leeftijd enz..., dan zou om te beginnen eerst een tabel "Persoon" maken, met daar in verschillende kolommen zoals, ID, Naam, Achternaam, Leeftijd en die kolommen ga je dan vullen met de data.
+- Je hebt een tabel "Persoon" met kolommen zoals ID, Naam, Achternaam, Leeftijd.
+![afbeelding](https://github.com/user-attachments/assets/6b7fa17f-a66b-4562-99f7-e069b1e72ce0)
+
 
 NoSQL:
-- Hier ga je in plaats van een hele tabel met kolommen en rijen gewoon simpel weg een object maken. In de Object geef je verschillende velden zoals, namen, leeftijd, stad,... en dan geef je al die velden een waarde dus een value.
+- Je gebruikt een object met velden zoals naam, leeftijd, stad, enz., en dan geef je al die velden een waarde dus een value.
+ bijvoorbeeld: 
 
-Bijvoorbeeld zo iets
 {
 "naam" = "Shahzeb"
 "leeftijd" = 25
 "stad" = "Tienen"
 }
 
-In de voorbeeld zie je maar 1 document van "Shahzeb", maar stel dat je heel mijn gezin zou pakken dus mijn zussen, mama en papa en daar ook van elk een document zou maken, dan zouden we al de documenten samen een collectie noemen want we horen bij elkaar. Je zou deze collectie dan Shahzeb's familie collectie noemen. Zo kan je 1000de collecties maken van leerkrachten tot top clubs.  
+In de voorbeeld zie je maar 1 document van "Shahzeb", maar stel dat je heel mijn gezin zou pakken dus mijn zussen, mama en papa en daar ook van elk een document zou maken, dan zouden we al de documenten samen een collectie noemen want we horen bij elkaar. Je zou deze collectie dan Shahzeb's familie collectie kunnen noemen. Zo kan je 1000de collecties maken van leerkrachten tot top clubs.  
 
-## 2.0 Start MongoDB met Docker
+## 2.0 Start MongoDB met Docker en Beheer MongoDB
 - Als eerste ga ik natuurlijk MongoDB laten opstarten met behulp van docker-compose.yml.
 <img src="https://github.com/user-attachments/assets/04cbccba-a865-47f7-a148-26e53a3e5e76" width="400"/>
 
@@ -55,8 +59,13 @@ Als hij er niet staat dan ga je terug kijken in je yml file waar je de localhost
 Ten slotte verbind je met de database 
 ![afbeelding](https://github.com/user-attachments/assets/a4faf6ce-e405-482a-a420-d65ad5d1c06a)
 
+### Probleemoplossing
+
+- Normaal zou de juiste localhost daar al staan.
+Als hij er niet staat dan ga je terug kijken in je yml file waar je de localhost heb aangegeven.
+
 -Stel dat het nogsteeds niet connecteert, dan kan je bij Authentication jou gebruikersnaam en wachtwoord geven die je ook in je yml hebt gegeven.
-![afbeelding](https://github.com/user-attachments/assets/2f7d6a8c-6801-4338-8fb9-8d97a492ee0c)
+<img src="https://github.com/user-attachments/assets/2f7d6a8c-6801-4338-8fb9-8d97a492ee0c" width="400"/>
 
 - Als je database verbonden is dan zie je zo iets
 ![afbeelding](https://github.com/user-attachments/assets/51d36eda-acd5-4530-820e-8cfa0aa27bcb)
@@ -66,12 +75,27 @@ Ten slotte verbind je met de database
 Als je jou database opent en op de localhost gaat staan in je VS Code en een rechter muis klik doet verschijnt er "add database". Dit gaat er dus voor zorgen dat je jou mongoDB database kan gaan beheren met Java Script 
 ![afbeelding](https://github.com/user-attachments/assets/ce9c9c0b-6e59-4a6c-b029-4454d5450814)
 
+- Ik vond het makkelijker met JavaScript te werken dus deed ik dat.
+1. Ik maakte een nieuwe database aan en een collection name met de volgende commando's:
+
+const database = 'paki'
+const collectionName = 'Hazoor'
+
+2. Nadien heb ik een array gemaakt met de voornaam en achternaam van football spelers en voeg ze toe als 1 opdracht.
+- Ik doe dit met de volgende commando's:
+- hier staan de objects in = **_const hazoor []_**
+- Zorgt er voor dat meerdere documenten tegelijk worden gevoegd als 1 opdracht = _**collection.insermany(hazoor)**_
+
+- is een commando dat de gevoegde objecten gaat opzoeken. = _**collection.find()**_
+
+<img src=" 
+https://github.com/user-attachments/assets/3def601b-e729-4332-a4ff-a586626c900d
+ " width="400"/>
 
 
 
 
-# 3.0 Beheer MongoDB
-# 4.0 beheer Software installatie
+# 3.0 beheer Software installatie
 
 
 
