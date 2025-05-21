@@ -6,7 +6,66 @@
 MongoDB is een database Management System (DBMS) dat werkt met documenten in plaats van tabellen. Het is een document-gebaseerde NoSQL-databank, ideaal voor flexibele datastructuren. Grote bedrijven zoals **EA, Adobe** en **Facebook** maken hier gebruik van.
 
 ### 1.1.2 Wat betekent NoSQL?
-NoSQL staat voor "Not Only Structured Query Language". Het werkt zonder tabellen of kolommen en gebruikt in plaats daarvan objecten of documenten.
+NoSQL staat voor "Not Only Structured Query Language", ok gekend als non-relational. Het werkt zonder tabellen of kolommen en gebruikt in plaats daarvan objecten of documenten.
+
+### 1.1.3 Waarom ontstond NoSQL
+In de jaren 1960 hadden developers eigenlijk nood aan een betere manier om data op te slagen. Er waren manieren voor 1960 om data op te slagen maar ze waren complex of niet optimaal. In 1970 kwam de woord 'database' voor het eerst in de wereld en sindsdien begon relationeel databases zeer beroemd te worden en werd het enorm veel gebruikt. Vandaag de dag word het nogsteeds gebruikt, alhoewel het gebruikt wordt, begint het enorm veel te worden. Er word steeds meet data gepusht in databanken en het wordt steeds complexer en complexer. Developers begonnen daarom te zoeken naar een makkelijkere en stabielere weg om data op te slagen en zo kwam de NoSQL de wereld binnen.
+
+### 1.1.4 Voordelen van No SQL:
+- Flexiebel:
+NoSQL heeft geen schema nodig, niet zoals de SQL databases zelf. Hierdoor kan het ongestructureerd en semi-gestructureerd data gaan opslagen in verschillende formaten.
+
+- Schaalbaarheid: NoSQL is ontworpen met schaalbaarheid als prioriteit. NoSQL maakt het mogelijk om gigantische datasets te verspreiden over meerdere servers en locaties.
+
+### Verschillende types NoSQL databases
+
+1. Key-Value
+De key-value database slaagt individuele records op. Deze sleutels en waarden kunnen van alle soorten data types zijn van nummers tot objecten. Alhoewel het alle soorten data types kunnen zijn moeten we uniek zijn, dit betekent dat je bij unieke data best deze database zou kunnen gebruiken.
+
+voorbeeld:
+
+Key | Value
+-- | --
+customer-123 | { “address”: “…”, name: “…”, “preferences”: {…} }
+customer-456 | { “address”: “…”, name: “…”, “preferences”: {…} }
+
+
+2.Document
+Een documentgebaseerde database slaat data op in hiërarchische structuren zoals JSON of XML. Het is flexibeler dan een key-value database en ondersteunt uitgebreidere zoekmogelijkheden. Documenten kunnen makkelijk aangepast worden aan de behoeften van een applicatie en kunnen zelfs relaties modelleren
+
+voorbeeld
+[
+  {
+    "product_title": "Codecademy SQL T-shirt",
+    "description": "SQL > NoSQL",
+    "link": "https://shop.codecademy.com/collections/student-swag/products/sql-tshirt"
+    "shipping_details": {
+      "weight": 350,
+      "width": 10,
+      "height": 10,
+      "depth": 1
+    },
+    "sizes": ["S", "M", "L", "XL"],
+    "quantity": 101010101010,
+    "pricing": {
+      "price": 14.99
+    }
+  }
+]
+
+3.Graph
+
+Een grafendatabase slaat data op in knopen (nodes) en relaties (edges). Relaties zijn eenvoudig op te zetten, te beheren en te doorzoeken. Dit maakt grafendatabases ideaal voor toepassingen zoals aanbevelingssystemen, waarbij verbanden tussen items belangrijk zijn.
+
+voorbeeld:
+
+user -> Shahzeb -> zoekt -> categorie: football t-shirt 
+                                                         } Product: T-shirt met camera
+user -> Shazheb -> zoekt )> Categorie: camera
+
+vele marketing's bedrijven gebruiken dit manier van verkoop.
+4.Column georiënteerd
+
 
 
 
@@ -26,6 +85,12 @@ Je hebt een tabel "Persoon" met kolommen zoals ID, Naam, Achternaam, Leeftijd:
 }
 
 In de voorbeeld zie je maar 1 document van "Shahzeb", maar stel dat je heel mijn gezin zou pakken dus mijn zussen, mama en papa en daar ook van elk een document zou maken, dan zouden we al de documenten samen een collectie noemen want we horen bij elkaar. Je zou deze collectie dan Shahzeb's familie collectie kunnen noemen. Zo kan je 1000de collecties maken van leerkrachten tot top clubs.  
+
+
+
+
+
+
 
 # 2.0 Start MongoDB met Docker en beheer MongoDB
 ## 2.1 Docker Compose bestand
@@ -57,6 +122,7 @@ Bij verbindingsfout: extra poort toevoegen
 <img src="https://github.com/user-attachments/assets/a80a0474-c8bc-4eec-93ff-98e5801168af" width="400"/>
 
 Maak verbinding:
+
 <img src="https://github.com/user-attachments/assets/29bb7508-8e4e-4dea-ae15-032b986f506d" width="400"/>
 
 <img src="https://github.com/user-attachments/assets/113192ff-dda8-4a04-bf64-3df2e3742723" width="400"/>
@@ -96,7 +162,94 @@ Resultaat:
 
 
 
-# 3.0 beheer Software installatie
+# 3.0 beheer
+ ## 3.1 Beheer van MongoDB
+ ### 3.1.1 Back-up maken van MongoDB via Docker
+1. Om een backup te maken van de mongoDB database moet ik eerst gaan kijken of het effectief draait. Ik doe dat met deze commando:
+
+**_docker ps_** = dit commando geeft weer hoeveel containers er aan het runnen zijn
+
+![afbeelding](https://github.com/user-attachments/assets/dcdbccf0-236b-4204-a3f8-508b2d3a30ee)
+2. map + yml file 
+
+  2.1 Ik ga eerst een map aanmaken mongo-backup 
+  2.2 Dan ga ik mijn yml file gaan aanpassen zodat mongoDB toegang heeft tot dit file.
+  2.3 Herstart je container
+![afbeelding](https://github.com/user-attachments/assets/4bc6b378-08b6-44a4-905f-061465903552)
+
+
+commando's:
+
+map aanmaken = mkdir mongo-backup
+
+sluit van container = docker-compose down
+
+opstart van container = docker-compose up -d
+
+
+
+Als je deze commando hebt uitgevoerd zal er zo iets verschenen worden in je Bash
+![afbeelding](https://github.com/user-attachments/assets/2097e395-75a3-43a2-83d7-b289b0f02c5b)
+
+
+3. Ik ga mijn docker-compose.yml aanpassen zodat backup automatisch op mijn computer staat.
+![afbeelding](https://github.com/user-attachments/assets/17b8a5ad-b070-4f52-beb3-18dc2967c3ff)
+
+4. Ik run daarna de volgende commando zodat de backup op mijn computer komt te staan
+
+docker exec -t mongodb-docker mongodump \
+  --username root \
+  --password example \
+  --authenticationDatabase admin \
+  --out /data/backup
+
+![afbeelding](https://github.com/user-attachments/assets/b8350db4-cfd9-40dc-9d72-30f11a60e3a0)
+
+
+
+
+
+Schaalbaarheid
+MongoDB is schaalbaar via:
+
+- Verticale schaalbaarheid: dit zorgt er voor dat er meer RAM en CPU word gegeven aan de host
+
+## 3.2 Docker Volumes voor Persistente Opslag
+standaart slaagt mongodb data op in /data/db. Als je dit niet koppelt aan een volume dan kan je data verliezen zodra de container weer word opgestart
+
+Volume definitie in docker-compose.yml
+
+services:
+  mongo:
+    image: mongo
+    restart: always
+    ports:
+      - 27017:27017
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+    volumes:
+      - mongodb_data:/data/db  # <-- volume hier
+
+volumes:
+  mongodb_data:
+Wat doet dit?
+mongodb_data is een Docker volume.
+
+Alles wat je in MongoDB opslaat (collections, documenten, users, etc.) blijft bewaard zelfs als je de container verwijdert.
+
+Volume inspecteren
+Wil je zien waar Docker het volume heeft opgeslagen?
+
+**_docker volume inspect mongodb_data_**
+
+Of lijst alle volumes:
+
+**_docker volume ls_**
+
+Wil je de data uit een volume back-uppen of overzetten?
+
+**_docker run --rm -v mongodb_data:/volume -v $(pwd):/backup alpine cp -r /volume_**
 
 
 
