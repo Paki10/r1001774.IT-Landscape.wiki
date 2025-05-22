@@ -83,6 +83,20 @@ package.json
 2.5 Ik maak de dependencies en package.json
 ![afbeelding](https://github.com/user-attachments/assets/460385f7-2153-436e-bc73-c65e59dab523)
 
+2.6 dan ga ik een repo gaan initialiseren en de gemaakte data er in pushen
+
+![afbeelding](https://github.com/user-attachments/assets/6f4ccf6a-bfa6-4c65-8305-ad825353fa18)
+
+2.7 Ik heb de branch veranderd van master naar main, omdat het anders niet wilde pushen 
+![afbeelding](https://github.com/user-attachments/assets/7094b824-462f-4afe-b2be-484fad8cfda7)
+
+2.8 Nu ga ik in Github Action aanmaken
+deze code zorgt er voor dat Github automatisch een Docker image aanmaakt en het pusht naar mijn Github Container.
+![afbeelding](https://github.com/user-attachments/assets/c4aff511-37d0-485b-a652-92d58ad77e62)
+
+
+
+
 
 
 
