@@ -30,7 +30,7 @@ Vroeger moesten bedrijven  een product programmeren, zelf bouwen, zelf testen en
 ***
 
 
-### 1.2 Hoe is dit nu mogelijk?
+### 1.1.2 Hoe is dit nu mogelijk?
 
 - Continious Integratie: De CI vraagt dat programmeurs code gaan gaan pushen in een gezamenlijke repository verschillende keren in een dag. Al de code die in de repository word gezet, word  nagekeken of geverifieerd door een automatische build. Zo kan de product owner, programmeurs, andere werknemers al in het begin kijken of dat er eventuele fouten zijn.
 
@@ -44,7 +44,7 @@ Er worden verschillende test codes uitgevoerd nadat de code gepusht wordt in een
 ***
 
 
-### 1.3 Waarom zou je CI/CD gebruiken?
+### 1.1.3 Waarom zou je CI/CD gebruiken?
 
 Het is veel simpeler en handiger. Het automatiseert werkt en bespaart bedrijven uren veel tijd. Als het niet zou bestaan zouden bedrijven al dit werk handmatig moeten doen. Het detecteert daarnaast heel snel errors en fouten voordat het uberhaupt wordt gereleased. Stel je maar voor dat je code pusht naar miljoenen medewerkers vol met bugs en problemen. Ik denk niet dat ze dat leuk gaan vinden. Daarnaast beschermt het ons van Technische schuld. Technische schuld is een metafoor waarbij problemen in de code of in het ontwerp gelijk wordt gesteld aan financiële schulden, doordat technische onderwerp- of ontwikkelingskeuzes zijn gemaakt voor korte termijn winst met lange termijn gevolgen. 
 
@@ -54,17 +54,17 @@ Het is veel simpeler en handiger. Het automatiseert werkt en bespaart bedrijven 
 ***
 
 
-### 1.4 Wat zijn de voordelen van CI/CD?
+### 1.1.4 Wat zijn de voordelen van CI/CD?
 1. De tijd om een cyclus te vervoledigen verloopt sneller
 2. Tevreden werknemers. Je werknemers gaan minder werk moeten doen en kunnen sneller een project afronden, wat gaat zorgen voor tevreden werknemers en een toename in cijfers.
 3. Maakt sneller geld voor bedrijven, code die door een pipeline runt en in productie maakt geld, dan een code die ergens in een harde schijf zit.
 
-2.0 Opzetten CI/CD Pipeline
+# 2.0 Opzetten CI/CD Pipeline
 
-2.1 Ik maak eerst een map aan.
+## 2.1 Ik maak eerst een map aan.
 ![afbeelding](https://github.com/user-attachments/assets/efb8e034-de1e-4c7b-b683-00486aec87bc)
 
-2.2 Deze map ga ik openen in VS Code ik ga de volgende files aanmaken:
+## 2.2 Deze map ga ik openen in VS Code ik ga de volgende files aanmaken:
 - Dockerfile
 - app.js
 package.json
@@ -72,34 +72,88 @@ package.json
 
 ![afbeelding](https://github.com/user-attachments/assets/8ee6393f-ff77-4759-a342-2f407bcc3ed0)
 
-2.3 Vervolgens ga ik de app.js file gaan vullen met een commando. Dit code gaat een node.js webserver aanmaken met poort 4586, waar als ik dat ga op zoeken op mijn browser met localhost dan kan ik er op. Indien het runt en werkt krijg ik mijn rest tekst te lezen.
+***
+
+## 2.3 Vervolgens ga ik de app.js file gaan vullen met een commando. Dit code gaat een node.js webserver aanmaken met poort 4586, waar als ik dat ga op zoeken op mijn browser met localhost dan kan ik er op. Indien het runt en werkt krijg ik mijn rest tekst te lezen.
 
 ![afbeelding](https://github.com/user-attachments/assets/e81443e4-5886-49cb-93ce-6f26d2abaf9b)
 
-2.4 Hier ga ik in de dockerfile een code schrijven dat een node.js docker image dat opgestart gaat worden , dependencies installeert en draait op poort 4586
+***
+
+
+## 2.4 Hier ga ik in de dockerfile een code schrijven dat een node.js docker image dat opgestart gaat worden , dependencies installeert en draait op poort 4586
 
 ![afbeelding](https://github.com/user-attachments/assets/d91d550f-416b-4d6d-ac63-aee7dfde8f2d)
 
-2.5 Ik maak de dependencies en package.json
+***
+
+
+## 2.5 Ik maak de dependencies en package.json
 ![afbeelding](https://github.com/user-attachments/assets/460385f7-2153-436e-bc73-c65e59dab523)
 
-2.6 dan ga ik een repo gaan initialiseren en de gemaakte data er in pushen
+## 2.6 dan ga ik een repo gaan initialiseren en de gemaakte data er in pushen
 
 ![afbeelding](https://github.com/user-attachments/assets/6f4ccf6a-bfa6-4c65-8305-ad825353fa18)
 
-2.7 Ik heb de branch veranderd van master naar main, omdat het anders niet wilde pushen 
+***
+
+
+## 2.7 Ik heb de branch veranderd van master naar main, omdat het anders niet wilde pushen 
 ![afbeelding](https://github.com/user-attachments/assets/7094b824-462f-4afe-b2be-484fad8cfda7)
 
-2.8 Nu ga ik in Github Action aanmaken
+***
+
+
+## 2.8 Nu ga ik folder aan ik een repository aanmaken en die linken aan mijn GitHub Action
 deze code zorgt er voor dat Github automatisch een Docker image aanmaakt en het pusht naar mijn Github Container.
+
 ![afbeelding](https://github.com/user-attachments/assets/c4aff511-37d0-485b-a652-92d58ad77e62)
 
+***
 
 
+## 2.9 Als alles goed verlopen is moet je ten slotte gewoon een git push doen en dan moet je dit zien in je github repo.
+
+![afbeelding](https://github.com/user-attachments/assets/974f2397-ffaa-43e5-88c4-8281088e0a4d)
+
+***
 
 
+Dit is de link naar de apparte repo dat ik heb gemaakt
+https://github.com/Paki10/CI-CD-Pipeline.git
 
 
+***
 
 
+# 3.0 De bronnen dat ik heb gebruikt:
 
+https://docs.github.com/en/actions/use-cases-and-examples/publishing-packages/publishing-docker-images
+
+***
+
+
+https://www.google.com/search?client=firefox-b-d&q=Github+Pipeline+maken+met+Docker#fpstate=ive&vld=cid:fea38058,vid:6Roj4l4MdtE,st:0
+
+***
+
+https://www.youtube.com/watch?v=M4CXOocovZ4
+
+
+***
+https://www.redhat.com/en/topics/devops/what-is-ci-cd
+
+***
+https://www.blackduck.com/glossary/what-is-cicd.html
+
+***
+https://asana.com/nl/resources/technical-debt
+
+***
+https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/
+
+***
+https://docs.github.com/en/actions/publishing-packages/publishing-docker-images
+
+***
+https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions
