@@ -205,6 +205,7 @@ Als alles goed is, zie je een container met een groen bolletje en een vierkantje
 ### 4.1.3 Getting Started
 Klik op de link met poort 80:80 onder de kolom "Port(s)".
 Je ziet dan het volgende scherm, In dit scherm wordt uitgelegd wat een container en een image is.
+
 <img src="https://github.com/user-attachments/assets/f8b9b339-58b1-41e5-b22a-1094b4cee261" width="400"/>
 
 ***
@@ -264,7 +265,7 @@ Daarin staan commando’s die nodig zijn om de container te bouwen en op te star
 
 ***
 
-### 4.6.1.1 Container image bouwen
+### 4.1.6.1 Container image bouwen
 
 Gebruik het volgende commando:
 
@@ -382,6 +383,9 @@ _**docker run -dp 3000:3000 getting-started**_
 
 2. Gebruik de volgende commando om je tag te pushen naar de repository
 _** docker push shahzeb111/getting-started:tagname **_
+
+
+***
 
 <img src="https://github.com/user-attachments/assets/d0f99fd3-2840-4fec-a07b-6c1539a6fa12"  width="400"/>
 
