@@ -637,8 +637,9 @@ commando:
 
 docker run -it --network todo-app nicolaka/netshoot
 
-![afbeelding](https://github.com/user-attachments/assets/e00194d9-96be-4228-bd9d-d3bce20787b2)
+
 <img src="https://github.com/user-attachments/assets/e00194d9-96be-4228-bd9d-d3bce20787b2" width="400"/>
+
 ***
 
 
@@ -683,6 +684,7 @@ Het is een tool dat ontworpen is om meerdere containers als 1 dienst te draaien.
 voorbeeld yml file:
 
 <img src="https://github.com/user-attachments/assets/b5241ef7-1e84-4596-a559-e53944e41444" width="400"/>
+
 ***
 
 7.2 Hoe maak je zo een compose file stap voor stap:
