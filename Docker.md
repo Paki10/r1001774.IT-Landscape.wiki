@@ -378,5 +378,38 @@ Als een goede Programeur valideer je zoveel als je kan. Je kijkt alles grondig n
 - Op deze manier start je een DB met ubuntu en voeg je daar data in.
 
 
+4.4.2 Container Volumes
+Dit zorgt er voor dat wanneer een container sluit, dat alles blijft opgeslagen voor wanneer er een nieuwe opent dat de persoon kan vertrekken waar hij was gestopt
+
+Waar te vinden?
+Als je wil weten waar docker je data opslaagt kan je het altijd vinden met de commando:
+**_docker volume inspect_**
+
+Hoe werkt dit nu eigenlijk, ik leg je het hier stap voor stap uit:
+
+1. ik maak een volume aan door de commando docker volume create todo-db
+![afbeelding](https://github.com/user-attachments/assets/37dbf86b-6834-4987-8d95-fa6d2b5e51ab)
+
+2. Start je container localhost:3000 weer op met de commando en zet er een paar todos in.
+
+commando: docker run -dp 3000:3000 -v todo-db:/etc/todos getting-started
+
+![afbeelding](https://github.com/user-attachments/assets/28344c91-3163-463b-afa9-d73c86f0e540)
+
+3. Verwijder de container met de ID je kan deze vinden met de volgende commando(1) en om de container de verwijderen gebruik je deze commando(2).
+(1): docker ps
+(2): docker rm -f <container-id>
+
+![afbeelding](https://github.com/user-attachments/assets/34dcc715-4be3-4739-ab05-c5f03cbe75c6)
+
+![afbeelding](https://github.com/user-attachments/assets/00c090b1-c9cf-49e8-8a42-4e9925156b5f)
+
+4. Start nadien een nieuwe container met de command
+docker run -dp 3000:3000 -v todo-db:/etc/todos getting-started
+![afbeelding](https://github.com/user-attachments/assets/f49f5a2c-dbbc-4df5-a306-1ca599163d35)
+
+5. Zoek terug de localhost op, je items moeten er nog staan.
+![afbeelding](https://github.com/user-attachments/assets/63061b02-85ae-4bed-9b28-702cde4a34a4)
+
 
 
