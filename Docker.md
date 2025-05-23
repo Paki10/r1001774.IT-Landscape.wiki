@@ -121,26 +121,28 @@ Uit 1 image kunnen eer meerdere containers afgevuurd worden.
 ## 3.1 Installatie Docker
 
 ### 3.1.1 Je surft naar Docker Dekstop op je browser
-![afbeelding](https://github.com/user-attachments/assets/7ce9628a-dd7c-4044-b026-9e0ada17d6d9)
+<img src="https://github.com/user-attachments/assets/7ce9628a-dd7c-4044-b026-9e0ada17d6d9" width="400"/
 
 ***
 
 ### 3.1.2 Je klikt op de juiste link. 
-![afbeelding](https://github.com/user-attachments/assets/d19bdf2f-4fa4-4781-9746-5a3de944d86c)
+<img src="https://github.com/user-attachments/assets/d19bdf2f-4fa4-4781-9746-5a3de944d86c" width="400"/
 (Ik heb Windows, dus ik installeer het voor windows maar je kan het ook installeren voor Mac en Linux)
+
 
 ***
 
 ### 3.1.3 Installeer Docker
 (Het is belangrijk dat je de nieuwste versie van Docker installeert zodat er geen enkel probleem kan zijn tijdens het gebruiken van Docker)
 Als alles goed is verlopen verschijnt er in je browser bij downloads zo iets
-![afbeelding](https://github.com/user-attachments/assets/b86d3ea9-0342-43d6-8771-d1b6002eba04)
+
+<img src="https://github.com/user-attachments/assets/b86d3ea9-0342-43d6-8771-d1b6002eba04" width="400"/
 
 ***
 
 ### 3.3.4 Als alles goed is verlopen verschijnt er dit op je scherm
-![afbeelding](https://github.com/user-attachments/assets/d6d9443a-f839-4c66-a9ed-ad5fe134aa24)
 
+<img src="https://github.com/user-attachments/assets/d6d9443a-f839-4c66-a9ed-ad5fe134aa24" width="400"/>
 ***
 
 ### 3.3.5 Vervolgens druk je op ja en unpackt hij de files
@@ -435,7 +437,9 @@ Het is uiteraard logisch dat alles wat we aan het doen zijn in onze todo list, d
 ***
 
 - Indien je de commando hebt uitgevoerd krijg je dit te zien in je container 
-![afbeelding](https://github.com/user-attachments/assets/eebd68f5-6aa5-488a-a72e-76e3db12ceae)
+
+<img src="https://github.com/user-attachments/assets/eebd68f5-6aa5-488a-a72e-76e3db12ceae" width="400"/
+
 
 ***
 
@@ -445,15 +449,16 @@ Als een goede Programmeur valideer je zoveel als je kan. Je kijkt alles grondig 
 2. Klik op de 3 puntjes
 3. Klik op "open terminal"
 
-![afbeelding](https://github.com/user-attachments/assets/acfff7f0-3f06-42b0-9c8b-5c5923c29fd9)
+<img src="https://github.com/user-attachments/assets/acfff7f0-3f06-42b0-9c8b-5c5923c29fd9" width="400"/
+
 
 ***
 
 4. In de terminal run je het volgende commando _**cat /data.txt**_ . Je krijgt vervolgens een cijfer te zien tussen 1 en 10000.
 
-![afbeelding](https://github.com/user-attachments/assets/9b560f5d-8763-4b52-907f-c3b1cbf36aea)
 
 
+<img src="https://github.com/user-attachments/assets/9b560f5d-8763-4b52-907f-c3b1cbf36aea" width="400"/
 
 - Op deze manier start je een DB met ubuntu en voeg je daar data in.
 
@@ -473,7 +478,7 @@ Als je wil weten waar docker je data opslaagt kan je het altijd vinden met de co
 
 1. ik maak een volume aan door de commando docker volume create todo-db
 
-![afbeelding](https://github.com/user-attachments/assets/37dbf86b-6834-4987-8d95-fa6d2b5e51ab)
+<img src="https://github.com/user-attachments/assets/37dbf86b-6834-4987-8d95-fa6d2b5e51ab" width="400"/
 
 ***
 
@@ -481,31 +486,29 @@ Als je wil weten waar docker je data opslaagt kan je het altijd vinden met de co
 
 commando: docker run -dp 3000:3000 -v todo-db:/etc/todos getting-started
 
-![afbeelding](https://github.com/user-attachments/assets/28344c91-3163-463b-afa9-d73c86f0e540)
-
+<img src="https://github.com/user-attachments/assets/28344c91-3163-463b-afa9-d73c86f0e540" width="400"/
 ***
 
 3. Verwijder de container met de ID je kan deze vinden met de volgende commando(1) en om de container de verwijderen gebruik je deze commando(2).
 (1): docker ps
 (2): docker rm -f <container-id>
 
-![afbeelding](https://github.com/user-attachments/assets/34dcc715-4be3-4739-ab05-c5f03cbe75c6)
+<img src="https://github.com/user-attachments/assets/34dcc715-4be3-4739-ab05-c5f03cbe75c6" width="400"/
 
 ***
-
-![afbeelding](https://github.com/user-attachments/assets/00c090b1-c9cf-49e8-8a42-4e9925156b5f)
+<img src="https://github.com/user-attachments/assets/00c090b1-c9cf-49e8-8a42-4e9925156b5f" width="400"/
 
 ***
 
 4. Start nadien een nieuwe container met de command
 docker run -dp 3000:3000 -v todo-db:/etc/todos getting-started
-![afbeelding](https://github.com/user-attachments/assets/f49f5a2c-dbbc-4df5-a306-1ca599163d35)
 
+<img src="https://github.com/user-attachments/assets/f49f5a2c-dbbc-4df5-a306-1ca599163d35" width="400"/
 ***
 
 5. Zoek terug de localhost op, je items moeten er nog staan.
 
-![afbeelding](https://github.com/user-attachments/assets/63061b02-85ae-4bed-9b28-702cde4a34a4)
+<img src="https://github.com/user-attachments/assets/63061b02-85ae-4bed-9b28-702cde4a34a4" width="400"/
 
 
 # 5.0 Bind Mount
@@ -536,7 +539,8 @@ in je terminal run je deze commando:
 **_>>     node:18-alpine `_**
 **_>>     sh -c "yarn install && yarn run dev"_**
 
-![afbeelding](https://github.com/user-attachments/assets/412f0c21-4702-40b2-86d6-40f54739c580)
+
+<img src="https://github.com/user-attachments/assets/412f0c21-4702-40b2-86d6-40f54739c580" width="400"/
 
 ***
 
@@ -547,23 +551,24 @@ _**docker logs b449516b8f957c9abd745e4634c27b0f82809d2ba73430f8fff123f4e3b7ea04*
 
 - Je zou zo iets moeten zien
 
-![afbeelding](https://github.com/user-attachments/assets/ca8fc40b-e69d-466a-a5a8-9361f2d90e28)
+<img src="https://github.com/user-attachments/assets/ca8fc40b-e69d-466a-a5a8-9361f2d90e28" width="400"/
 
 ***
 
 ### 3. We passen "Add Item" naar "Add"
 
-![afbeelding](https://github.com/user-attachments/assets/0b3d2927-3cc3-4e0f-be37-c73f891f64d9)
+
+<img src="https://github.com/user-attachments/assets/0b3d2927-3cc3-4e0f-be37-c73f891f64d9" width="400"/
 
 ***
 
-![afbeelding](https://github.com/user-attachments/assets/7503a34f-0a80-4a19-b6d4-e223d959fb62)
-
+<img src="https://github.com/user-attachments/assets/7503a34f-0a80-4a19-b6d4-e223d959fb62" width="400"/
 ***
 
 ### 3.1 Refresh je browser de "Add Item" submit button zal veranderd zijn naar "Add"
 
-![afbeelding](https://github.com/user-attachments/assets/044cb661-5023-4162-897e-0941d600b9b8)
+
+<img src="https://github.com/user-attachments/assets/044cb661-5023-4162-897e-0941d600b9b8" width="400"/
 
 ***
 
@@ -574,7 +579,8 @@ _**docker logs b449516b8f957c9abd745e4634c27b0f82809d2ba73430f8fff123f4e3b7ea04*
 ***
 
 ### 6.1.1. Maak een netwerk
-![afbeelding](https://github.com/user-attachments/assets/bb6ecbfd-57fc-4615-a92b-6e270e24f955)
+
+<img src="https://github.com/user-attachments/assets/bb6ecbfd-57fc-4615-a92b-6e270e24f955" width="400"/
 
 ***
 
@@ -589,8 +595,8 @@ docker run -d \
     -e MYSQL_DATABASE=todos \
     mysql:8.0
 
-![afbeelding](https://github.com/user-attachments/assets/a8e4bdc6-da15-4df9-8f0c-e7e3efc72e62)
 
+<img src="https://github.com/user-attachments/assets/a8e4bdc6-da15-4df9-8f0c-e7e3efc72e62" width="400"/
 
 ***
 
@@ -600,7 +606,8 @@ commando:
 **_docker exec -it <mysql-container-id> mysql -p_**
 
 
-![afbeelding](https://github.com/user-attachments/assets/574e1f68-d098-488b-afc4-1feee549e262)
+![)
+<img src="https://github.com/user-attachments/assets/574e1f68-d098-488b-afc4-1feee549e262" width="400"/
 
 ***
 
@@ -608,8 +615,9 @@ commando:
 commando:
 **_SHOW DATABASES;_**
 
-![afbeelding](https://github.com/user-attachments/assets/5242d04f-0221-42cc-86ad-2e96b07e36db)
 
+
+<img src="https://github.com/user-attachments/assets/5242d04f-0221-42cc-86ad-2e96b07e36db" width="400"/
 
 ***
 
@@ -622,11 +630,12 @@ commando:
 docker run -it --network todo-app nicolaka/netshoot
 
 ![afbeelding](https://github.com/user-attachments/assets/e00194d9-96be-4228-bd9d-d3bce20787b2)
-
+<img src="https://github.com/user-attachments/assets/e00194d9-96be-4228-bd9d-d3bce20787b2" width="400"/
 ***
 
-![afbeelding](https://github.com/user-attachments/assets/e4478e60-4e8b-4a8d-bfcc-f18738ac9b75)
 
+
+<img src="https://github.com/user-attachments/assets/e4478e60-4e8b-4a8d-bfcc-f18738ac9b75" width="400"/
 
 ***
 
@@ -636,9 +645,8 @@ commando:
 
 dig mysql
 
-![afbeelding](https://github.com/user-attachments/assets/9aa25812-8c75-4f55-92e7-c6b665361396)
 
-
+<img src="https://github.com/user-attachments/assets/9aa25812-8c75-4f55-92e7-c6b665361396" width="400"/
 ***
 
 ### 6.2.3 App runnen 
@@ -666,8 +674,7 @@ Het is een tool dat ontworpen is om meerdere containers als 1 dienst te draaien.
 
 voorbeeld yml file:
 
-![afbeelding](https://github.com/user-attachments/assets/b5241ef7-1e84-4596-a559-e53944e41444)
-
+<img src="https://github.com/user-attachments/assets/b5241ef7-1e84-4596-a559-e53944e41444" width="400"/
 ***
 
 7.2 Hoe maak je zo een compose file stap voor stap:
@@ -705,7 +712,8 @@ _**command: sh -c "yarn install && yarn run dev"**_
 4. Envoirement
 5. volumes
 Zo dus:
-![afbeelding](https://github.com/user-attachments/assets/e22b6a96-4f71-4102-b878-070ea9e37e42)
+
+<img src="https://github.com/user-attachments/assets/e22b6a96-4f71-4102-b878-070ea9e37e42" width="400"/
 
 ***
 
