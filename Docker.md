@@ -412,4 +412,51 @@ docker run -dp 3000:3000 -v todo-db:/etc/todos getting-started
 ![afbeelding](https://github.com/user-attachments/assets/63061b02-85ae-4bed-9b28-702cde4a34a4)
 
 
+# 5.0 Bind Mount
+
+## 5.1 Wat zijn bind mount
+het is een ander soort koppeling dan een volume. Het is een koppeling waarmee je een directory vanuit je bestandsysteem van de host kunt delen met je container. Je kan dus een deel van je bestandsopstelling weer koppelen aan een andere locatie, terwijl het nogsteeds beschikbaar blijft op de originele locatie. Dit geeft jou meer controle over je applicatie. Ik gebruik een node-based applicatie, dus voor mij is het best dat ik de tool nodemon gebruik.
+
+### 1. Source code koppelen in de container.
+- Zie dat je in de app map zit in je terminal
+- Laat alleen de getting started container runnen.
+
+in je terminal run je deze commando:
+**_(bash):_**
+
+**_docker run -dp 3000:3000 \_**
+    **_-w /app -v "$(pwd):/app" \_**
+    **_node:18-alpine \_**
+    **_sh -c "yarn install && yarn run dev"_**
+
+**_(powershell):_**
+
+**_PS C:\Tweede Semeseter\IT Landscape\Opnieuw_App> docker run -dp 3000:3000 `_**
+**_>>     -w /app -v "$(pwd):/app" `_**
+**_>>     node:18-alpine `_**
+**_>>     sh -c "yarn install && yarn run dev"_**
+
+![afbeelding](https://github.com/user-attachments/assets/412f0c21-4702-40b2-86d6-40f54739c580)
+
+
+**_2. Check of dat het aan het runnen is met de id dat je van onder krijgt _**
+
+- Commando:
+_**docker logs b449516b8f957c9abd745e4634c27b0f82809d2ba73430f8fff123f4e3b7ea04**_
+
+- Je zou zo iets moeten zien
+![afbeelding](https://github.com/user-attachments/assets/ca8fc40b-e69d-466a-a5a8-9361f2d90e28)
+
+### 3. We passen "Add Item" naar "Add"
+
+![afbeelding](https://github.com/user-attachments/assets/0b3d2927-3cc3-4e0f-be37-c73f891f64d9)
+
+![afbeelding](https://github.com/user-attachments/assets/7503a34f-0a80-4a19-b6d4-e223d959fb62)
+
+### 3.1 Refresh je browser de "Add Item" submit button zal veranderd zijn naar "Add"
+
+![afbeelding](https://github.com/user-attachments/assets/044cb661-5023-4162-897e-0941d600b9b8)
+
+
+
 
