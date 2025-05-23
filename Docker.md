@@ -421,7 +421,9 @@ _** docker push shahzeb111/getting-started **_
 https://labs.play-with-docker.com/
 - Log je in.
 Je zou nu dit zien
+
 <img src="https://github.com/user-attachments/assets/684e9181-edba-47e8-84aa-14609d4063c2"  width="400"/>
+
 ***
 2. Pull je Container Image
 - via dit commando
