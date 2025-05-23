@@ -120,7 +120,7 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 2. Ik klik op pagina's
 3. Ik klik op pagina Toevoegen
 
-![afbeelding](https://github.com/user-attachments/assets/eeb78c1e-be82-4e16-a104-473b729a6445" width="400"/>
+<img src="https://github.com/user-attachments/assets/eeb78c1e-be82-4e16-a104-473b729a6445" width="400"/>
 
 4. Ik geef mijn pagina een titel
 
