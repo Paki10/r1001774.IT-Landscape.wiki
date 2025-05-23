@@ -457,6 +457,136 @@ _**docker logs b449516b8f957c9abd745e4634c27b0f82809d2ba73430f8fff123f4e3b7ea04*
 
 ![afbeelding](https://github.com/user-attachments/assets/044cb661-5023-4162-897e-0941d600b9b8)
 
+6.0 Docker kopelen aan SQL
+
+6.1 Ik leg je hier stap voor stap uit hoe je een SQL opstart en en verbind met Docker
+
+6.1.1. Maak een netwerk
+![afbeelding](https://github.com/user-attachments/assets/bb6ecbfd-57fc-4615-a92b-6e270e24f955)
+
+6.1.2. Start een SQL Container en koppel het aan de netwerkt met de code dat je krijg nadat je stap 1 uitvoert.
+
+commando:
+(bash)
+docker run -d \
+    --network todo-app --network-alias mysql \
+    -v todo-mysql-data:/var/lib/mysql \
+    -e MYSQL_ROOT_PASSWORD=secret \
+    -e MYSQL_DATABASE=todos \
+    mysql:8.0
+
+![afbeelding](https://github.com/user-attachments/assets/a8e4bdc6-da15-4df9-8f0c-e7e3efc72e62)
+
+6.1.3. Checken of het goed gelukt gebruik de code dat je krijgt na de stap 2 uit te voeren. Als je de passwoord prompt krijgt schrijf er **"secret"** in.
+
+commando:
+**_docker exec -it <mysql-container-id> mysql -p_**
+
+
+![afbeelding](https://github.com/user-attachments/assets/574e1f68-d098-488b-afc4-1feee549e262)
+
+6.1.4. Check of het gelukt is
+commando:
+**_SHOW DATABASES;_**
+
+![afbeelding](https://github.com/user-attachments/assets/5242d04f-0221-42cc-86ad-2e96b07e36db)
+
+
+6.2 Connect met MySQL
+
+6.2.1 Connect to the same network(1) en we gaan ook de IP adress opzoeken van mysql
+(1)
+commando:
+
+docker run -it --network todo-app nicolaka/netshoot
+
+![afbeelding](https://github.com/user-attachments/assets/e00194d9-96be-4228-bd9d-d3bce20787b2)
+![afbeelding](https://github.com/user-attachments/assets/e4478e60-4e8b-4a8d-bfcc-f18738ac9b75)
+
+
+(2) IP adress vinden: 
+
+commando:
+
+dig mysql
+
+![afbeelding](https://github.com/user-attachments/assets/9aa25812-8c75-4f55-92e7-c6b665361396)
+
+6.2.3 App runnen 
+- Ik heb overal gezocht en geprobeerd om de app te runnen met SQL, maar het lukte niet.
+
+commando:
+docker run -dp 3000:3000 \
+  -w /app -v "$(pwd):/app" \
+  --network todo-app \
+  -e MYSQL_HOST=mysql \
+  -e MYSQL_USER=root \
+  -e MYSQL_PASSWORD=secret \
+  -e MYSQL_DB=todos \
+  node:18-alpine \
+  sh -c "yarn install && yarn run dev"
+zsh: command not found: docker
+
+
+### 7.0 Gebruik Docker Compose
+## 7.1 Wat is Docker Compose?
+Het is een tool dat ontworpen is om meerdere containers als 1 dienst te draaien. Je kan dus via yml bestand alle diensten schrijven dat je nodig zou hebben om je applicatie te laten runnen
+
+voorbeeld yml file:
+![afbeelding](https://github.com/user-attachments/assets/b5241ef7-1e84-4596-a559-e53944e41444)
+
+7.2 Hoe maak je zo een compose file stap voor stap:
+in je app folder, maak je een nieuwe file aan met naam "docker-compose.ymml".
+
+1. Service
+- Als eerst definieren we een service en een image. Je mag zelf een naam kiezen voor service en voor image kies je **_node:18-alpine_** .
+
+2. Onder image zet je dit:
+_**command: sh -c "yarn install && yarn run dev"**_
+
+3. We stellen de poort in waar onze applicatie op aan het runnen
+
+**_ports:_**
+**_- 3000:3000_**
+
+4. We migreren beide directory's en de volume map door working_dir en volume
+
+**_working_dir: /app_**
+    **_volumes:_**
+      **_- ./:/app_**
+
+5. Ten slotte migreren we de "enviroment key"
+
+**_environment:_**
+      **_MYSQL_HOST: mysql_**
+      **_MYSQL_USER: root_**
+      **_MYSQL_PASSWORD: secret_**
+      **_MYSQL_DB: todos_**
+
+6. Bij de MySQL volgen we dezelfde stappen
+1. Mysql
+2. Image
+3. Volumes
+4. Envoirement
+5. volumes
+Zo dus:
+![afbeelding](https://github.com/user-attachments/assets/e22b6a96-4f71-4102-b878-070ea9e37e42)
+
+7.3 We runnen onze applicatie(1) en vervolgens kijken we de logs(2)
+
+commando:
+(1):
+**_docker compose up -d_**
+(2):
+**_docker compose logs -f_**
+
+
+
+
+
+
+
+
 
 
 
