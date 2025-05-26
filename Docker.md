@@ -121,12 +121,12 @@ Uit 1 image kunnen eer meerdere containers afgevuurd worden.
 ## 3.1 Installatie Docker
 
 ### 3.1.1 Je surft naar Docker Dekstop op je browser
-<img src="https://github.com/user-attachments/assets/7ce9628a-dd7c-4044-b026-9e0ada17d6d9" width="400"/
+<img src="https://github.com/user-attachments/assets/7ce9628a-dd7c-4044-b026-9e0ada17d6d9" width="400"/>
 
 ***
 
 ### 3.1.2 Je klikt op de juiste link. 
-<img src="https://github.com/user-attachments/assets/d19bdf2f-4fa4-4781-9746-5a3de944d86c" width="400"/
+<img src="https://github.com/user-attachments/assets/d19bdf2f-4fa4-4781-9746-5a3de944d86c" width="400"/>
 (Ik heb Windows, dus ik installeer het voor windows maar je kan het ook installeren voor Mac en Linux)
 
 
@@ -136,7 +136,7 @@ Uit 1 image kunnen eer meerdere containers afgevuurd worden.
 (Het is belangrijk dat je de nieuwste versie van Docker installeert zodat er geen enkel probleem kan zijn tijdens het gebruiken van Docker)
 Als alles goed is verlopen verschijnt er in je browser bij downloads zo iets
 
-<img src="https://github.com/user-attachments/assets/b86d3ea9-0342-43d6-8771-d1b6002eba04" width="400"/
+<img src="https://github.com/user-attachments/assets/b86d3ea9-0342-43d6-8771-d1b6002eba04" width="400"/>
 
 ***
 
