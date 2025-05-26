@@ -127,6 +127,7 @@ Uit 1 image kunnen eer meerdere containers afgevuurd worden.
 
 ### 3.1.2 Je klikt op de juiste link. 
 <img src="https://github.com/user-attachments/assets/d19bdf2f-4fa4-4781-9746-5a3de944d86c" width="400"/>
+
 (Ik heb Windows, dus ik installeer het voor windows maar je kan het ook installeren voor Mac en Linux)
 
 
@@ -260,6 +261,26 @@ _**Wat doet een Dockerfile?**_
 
 In dit voorbeeld maak je een Dockerfile aan in dezelfde map als package.json.
 Daarin staan commando’s die nodig zijn om de container te bouwen en op te starten.
+
+**### Stap - voor Stap uitleg hoe je een Dockerfile maakt.**
+
+_**Stap 1:**_ 
+Je kiest een basis image. Als je niet weet wat een image is, kan je het even gaan kijken bij "Images VS Container. Ik heb een node.js als basis image gebruikt.
+
+_**Wat is Alpine?**_
+Dit is een kleinere versie van de grote Linux ubuntu, deze is veel kleiner en makkelijker te installeren en op te starten. Dit maakt de gehele bestand minder zwaar.
+_**Stap 2:**_ 
+Het volgende dat je moet gaan doen is de work directory gaan weergeven. Dit is dus de map waar in je gaat werken en al je commando's worden dus daarbinnen uitgevoerd.
+
+_**Stap 3:**_ 
+Copy .. dit betekent, dat je alle bestanden gaat kopiëren naar de container. Dit is wel belangrijk, anders komen je bestanden niet terecht in je container.
+
+_**Stap 4:**_ 
+Als voorlaatste stap, moet je de dependencies gaan installeren. Je hebt DEV tools, dat gebruik je alleen bij de development van je project. Wanneer je dependencies gaat installeren kan je dat aangeven door "-save-dev". Ik doe dat hier niet want, ik heb dat niet nodig. Ik ben niet in development fase. Dat zorgt er ook voor dat mijn image minder zwaar is. yarn dient gewoon voor de dependencies te installeren als een productie-dependency.
+
+_**Stap 5:**_ 
+
+Tenslotte moet je een opstart commando geven. Als je node gebruikt als image, dan moet je ook wel een "node" op de begin zetten om het te laten runnen en dan geef je gewoon mee op de plaats waar je het wil runnen. CMD staat gewoon voor de prompt, dat moet je niet typen om het te laten runnen. ik laat het dus runnen met deze commando "node src/index.html"
 
 <img src="https://github.com/user-attachments/assets/917ae2ab-072e-47ca-9a49-0c9faa1e3b46" width="400"/>
 
