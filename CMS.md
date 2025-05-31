@@ -195,7 +195,7 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 <img src="https://github.com/user-attachments/assets/c4964b19-48a2-4e20-b680-53c97aa61db7" width="400"/>
 
 
-4.1.3 Eind resultaat CV Shahzeb
+### 4.1.3 Eind resultaat CV Shahzeb
 
 <img src="https://github.com/user-attachments/assets/d733887b-d664-4d44-9acb-5206382a6095" width="400"/>
 
@@ -212,4 +212,26 @@ Indien je problemen of moeilijkheden had bij de installatie kan je hier een bred
 
 <img src="https://github.com/user-attachments/assets/b8d0c13b-7ce8-4a54-8071-a7109a15cebc" width="400"/>
 
+# 5.0 Bronnen
+WordPress: https://wordpress.org/
+
+## 5.1 CMS:
+https://www.wix.com/blog/what-is-cms-in-web-design?utm_source=google&utm_medium=cpc&utm_campaign=20954991247^179370294203^search%20-%20us&experiment_id=^^752889407508^&gad_source=1&gad_campaignid=20954991247&gclid=Cj0KCQjw0erBBhDTARIsAKO8iqQq7gtrrwTOvYgFqsyQSfntKtzbK1A7J6CtLKRtQE9nneBCD9FbGYgaArOdEALw_wcB
+
+https://www.youtube.com/watch?v=l9BH23n1MNw
+
+## 5.2 Elementor:
+https://www.youtube.com/shorts/cp0gM9QwCsg
+https://www.youtube.com/watch?v=A0GRvT_WHaQ
+https://www.youtube.com/shorts/keKuutjdmUM
+https://www.youtube.com/watch?v=vOFY-b8lIWk
+CV Builder: https://www.youtube.com/watch?v=A0GRvT_WHaQ
+https://elementor.com/
+https://elementor.com/blog/programming-language-wordpress/
+
+
+## 5.3 Docker verbinden met WordPress
+https://www.youtube.com/watch?v=gEceSAJI_3s&t=489s
+https://www.youtube.com/shorts/ZgZGGRi0-DQ
+https://www.hostinger.com/tutorials/run-docker-wordpress?utm_campaign=Generic-Tutorials-DSA|NT:Se|LO:NL-EN&utm_medium=ppc&gad_source=1&gad_campaignid=20814753590&gclid=Cj0KCQjw0erBBhDTARIsAKO8iqT5BzVluwYHBMSF9l3eIaUZckOgom5acO6BjrZXsmhn2qxtnxqjCTQaAsP4EALw_wcB
 
