@@ -663,8 +663,6 @@ docker run -it --network todo-app nicolaka/netshoot
 
 ***
 
-
-
 <img src="https://github.com/user-attachments/assets/e4478e60-4e8b-4a8d-bfcc-f18738ac9b75" width="400"/>
 
 ***
@@ -677,12 +675,15 @@ dig mysql
 
 
 <img src="https://github.com/user-attachments/assets/9aa25812-8c75-4f55-92e7-c6b665361396" width="400"/>
+
 ***
 
-### 6.2.3 App runnen 
+### 6.2.3 App runnen
+ 
 - Ik heb overal gezocht en geprobeerd om de app te runnen met SQL, maar het lukte niet.
 
 commando:
+
 docker run -dp 3000:3000 \
   -w /app -v "$(pwd):/app" \
   --network todo-app \
@@ -695,9 +696,7 @@ docker run -dp 3000:3000 \
 zsh: command not found: docker
 
 
-### 7.0 Gebruik Docker Compose
-
-***
+# 7.0 Gebruik Docker Compose
 
 ## 7.1 Wat is Docker Compose?
 Het is een tool dat ontworpen is om meerdere containers als 1 dienst te draaien. Je kan dus via yml bestand alle diensten schrijven dat je nodig zou hebben om je applicatie te laten runnen
@@ -708,7 +707,7 @@ voorbeeld yml file:
 
 ***
 
-7.2 Hoe maak je zo een compose file stap voor stap:
+## 7.2 Hoe maak je zo een compose file stap voor stap:
 in je app folder, maak je een nieuwe file aan met naam "docker-compose.yml".
 
 1. Service
@@ -748,7 +747,7 @@ Zo dus:
 
 ***
 
-7.3 We runnen onze applicatie(1) en vervolgens kijken we de logs(2)
+## 7.3 We runnen onze applicatie(1) en vervolgens kijken we de logs(2)
 
 commando:
 (1):
@@ -758,8 +757,45 @@ commando:
 
 
 
+# 8.0 Bronnen
 
+**Docker tutorial:** 
+http://localhost/tutorial/
+http://localhost:3000/
 
+**Docker Geschiedenis?**
+https://kinsta.com/nl/kennisbank/wat-is-docker/
+https://en.wikipedia.org/wiki/Docker_(software)
+
+**Waarom wordt Docker gebruikt?**
+https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitleg/
+https://www.docker.com/resources/what-container/
+https://www.atlassian.com/microservices/cloud-computing/containers-vs-vms
+https://circleci.com/blog/docker-image-vs-container/
+
+**Docker en Ubuntu**
+https://docs.docker.com/desktop/setup/install/linux/ubuntu/
+https://www.hostinger.com/tutorials/what-is-ubuntu
+
+**Docker compose en Dockerfile**
+https://www.youtube.com/watch?app=desktop&v=Z44UJUXsOGA
+https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Dockerfile-vs-docker-compose-Whats-the-difference
+
+**Docker en Mysql**
+https://vijayasimhabr.medium.com/running-mysql-database-server-with-docker-ad10533473c7
+https://www.youtube.com/watch?v=kphq2TsVRIs
+
+Docker Volumes
+https://docs.docker.com/engine/storage/volumes/
+https://www.youtube.com/watch?v=n4LRpnqsXIo
+https://www.youtube.com/watch?v=dpVaSUamHto
+
+Docker Envoirement
+https://www.youtube.com/watch?v=NTIbaHjjfTE
+https://docs.docker.com/desktop/features/dev-environments/set-up/
+https://www.youtube.com/watch?v=0H2miBK_gAk
+
+ 
 
 
 
