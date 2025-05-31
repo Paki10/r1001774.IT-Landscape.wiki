@@ -64,24 +64,27 @@ Het is veel simpeler en handiger. Het automatiseert werkt en bespaart bedrijven 
 ## 2.1 Ik maak eerst een map aan.
 ![afbeelding](https://github.com/user-attachments/assets/efb8e034-de1e-4c7b-b683-00486aec87bc)
 
-## 2.2 Deze map ga ik openen in VS Code ik ga de volgende files aanmaken:
+## 2.2 Opening map
+### Deze map ga ik openen in VS Code en ik ga de volgende files aanmaken:
 - Dockerfile
 - app.js
-package.json
-.github/workflows/ docker-image.yml
+- package.json
+- .github/workflows/ docker-image.yml
 
 ![afbeelding](https://github.com/user-attachments/assets/8ee6393f-ff77-4759-a342-2f407bcc3ed0)
 
 ***
 
-## 2.3 Vervolgens ga ik de app.js file gaan vullen met een commando. Dit code gaat een node.js webserver aanmaken met poort 4586, waar als ik dat ga op zoeken op mijn browser met localhost dan kan ik er op. Indien het runt en werkt krijg ik mijn rest tekst te lezen.
+## 2.3 
+### Vervolgens ga ik de app.js file gaan vullen met een commando. Dit code gaat een node.js webserver aanmaken met poort 4586. Als ik dat ga op zoeken op mijn browser met localhost dan kan ik er op. Indien het loopt en werkt krijg ik mijn rest tekst te lezen.
 
 ![afbeelding](https://github.com/user-attachments/assets/e81443e4-5886-49cb-93ce-6f26d2abaf9b)
 
 ***
 
 
-## 2.4 Hier ga ik in de dockerfile een code schrijven dat een node.js docker image dat opgestart gaat worden , dependencies installeert en draait op poort 4586
+## 2.4 node.js en dependencies
+Hier ga ik in de dockerfile een code schrijven dat een node.js docker image dat opgestart gaat worden , dependencies installeert en draait op poort 4586
 
 ![afbeelding](https://github.com/user-attachments/assets/d91d550f-416b-4d6d-ac63-aee7dfde8f2d)
 
@@ -98,13 +101,15 @@ package.json
 ***
 
 
-## 2.7 Ik heb de branch veranderd van master naar main, omdat het anders niet wilde pushen 
+## 2.7 branch master -> main 
+### Ik heb de branch veranderd van master naar main, omdat het anders niet wilde pushen 
 ![afbeelding](https://github.com/user-attachments/assets/7094b824-462f-4afe-b2be-484fad8cfda7)
 
 ***
 
 
-## 2.8 Nu ga ik folder aan ik een repository aanmaken en die linken aan mijn GitHub Action
+## 2.8 folder aanmaken + GitHub Action
+### Nu ga ik een folder aanmaken in een  repository  en die linken aan mijn GitHub Action
 deze code zorgt er voor dat Github automatisch een Docker image aanmaakt en het pusht naar mijn Github Container.
 
 ![afbeelding](https://github.com/user-attachments/assets/c4aff511-37d0-485b-a652-92d58ad77e62)
@@ -112,7 +117,8 @@ deze code zorgt er voor dat Github automatisch een Docker image aanmaakt en het 
 ***
 
 
-## 2.9 Als alles goed verlopen is moet je ten slotte gewoon een git push doen en dan moet je dit zien in je github repo.
+## 2.9 einde CD/CI
+### Als alles goed verlopen is moet je ten slotte gewoon een git push doen en dan moet je dit zien in je github repo.
 
 ![afbeelding](https://github.com/user-attachments/assets/974f2397-ffaa-43e5-88c4-8281088e0a4d)
 
