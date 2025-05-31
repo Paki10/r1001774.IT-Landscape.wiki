@@ -75,7 +75,7 @@ Het is veel simpeler en handiger. Het automatiseert werkt en bespaart bedrijven 
 
 ***
 
-## 2.3 
+## 2.3 App.js en localhost
 ### Vervolgens ga ik de app.js file gaan vullen met een commando. Dit code gaat een node.js webserver aanmaken met poort 4586. Als ik dat ga op zoeken op mijn browser met localhost dan kan ik er op. Indien het loopt en werkt krijg ik mijn rest tekst te lezen.
 
 ![afbeelding](https://github.com/user-attachments/assets/e81443e4-5886-49cb-93ce-6f26d2abaf9b)
