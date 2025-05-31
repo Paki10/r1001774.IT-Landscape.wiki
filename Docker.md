@@ -709,7 +709,7 @@ voorbeeld yml file:
 ***
 
 7.2 Hoe maak je zo een compose file stap voor stap:
-in je app folder, maak je een nieuwe file aan met naam "docker-compose.ymml".
+in je app folder, maak je een nieuwe file aan met naam "docker-compose.yml".
 
 1. Service
 - Als eerst definieren we een service en een image. Je mag zelf een naam kiezen voor service en voor image kies je **_node:18-alpine_** .
