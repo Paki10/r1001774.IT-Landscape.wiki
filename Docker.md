@@ -785,12 +785,12 @@ https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Do
 https://vijayasimhabr.medium.com/running-mysql-database-server-with-docker-ad10533473c7
 https://www.youtube.com/watch?v=kphq2TsVRIs
 
-Docker Volumes
+**Docker Volumes**
 https://docs.docker.com/engine/storage/volumes/
 https://www.youtube.com/watch?v=n4LRpnqsXIo
 https://www.youtube.com/watch?v=dpVaSUamHto
 
-Docker Envoirement
+**Docker Envoirement**
 https://www.youtube.com/watch?v=NTIbaHjjfTE
 https://docs.docker.com/desktop/features/dev-environments/set-up/
 https://www.youtube.com/watch?v=0H2miBK_gAk
